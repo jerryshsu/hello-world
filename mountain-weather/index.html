@@ -121,7 +121,7 @@ const $=i=>document.getElementById(i),H=36e5;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 // id, 名稱, 緯度, 經度, 海拔
-const PRE=[['hehuan-n','合歡北峰',24.1814,121.2817,3422],['xue-e','雪山東峰',24.3886,121.2717,3201],['xue','雪山主峰',24.3833,121.2317,3886],['yushan','玉山主峰',23.47,120.9573,3952],['hehuan','合歡主峰',24.1425,121.2722,3417],['qilai-n','奇萊北峰',24.1183,121.3247,3607],['nanhu','南湖大山',24.3617,121.4392,3742],['daba','大霸尖山',24.4594,121.2583,3492],['jiaming','嘉明湖',23.2933,121.0347,3310],['qixing','七星山',25.1706,121.5536,1120]].map(([id,n,a,o,e])=>({id,n,a,o,e,z:8}));
+const PRE=[['hehuan-n','合歡北峰',24.1814,121.2817,3422],['xue-e','雪山東峰',24.3886,121.2717,3201],['xue','雪山主峰',24.3833,121.2317,3886],['daxue','大雪山',24.3419,121.1247,3530],['daxue-park','大雪山遊樂區',24.2448,120.975,2300],['yushan','玉山主峰',23.47,120.9573,3952],['hehuan','合歡主峰',24.1425,121.2722,3417],['qilai-n','奇萊北峰',24.1183,121.3247,3607],['nanhu','南湖大山',24.3617,121.4392,3742],['daba','大霸尖山',24.4594,121.2583,3492],['jiaming','嘉明湖',23.2933,121.0347,3310],['qixing','七星山',25.1706,121.5536,1120]].map(([id,n,a,o,e])=>({id,n,a,o,e,z:8}));
 // 存檔預報：每筆為 溫度,風速,風向,天氣,降水；h 為逐時，s 為每六小時
 const SYM={sl:'sleet',hs:'heavysleet',sn:'snow',ls:'lightsnow',fg:'fog',cl:'cloudy',pc:'partlycloudy',fa:'fair',cs:'clearsky',lr:'lightrain',rs:'lightrainshowers'};
 const SAVED={'hehuan-n':{at:'2026-12-25T19:15:09Z',from:'2026-12-25T19:00:00Z',
